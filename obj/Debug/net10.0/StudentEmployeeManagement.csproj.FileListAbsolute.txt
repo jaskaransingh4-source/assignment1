@@ -1,0 +1,14 @@
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\bin\Debug\net10.0\StudentEmployeeManagement.exe
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\bin\Debug\net10.0\StudentEmployeeManagement.deps.json
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\bin\Debug\net10.0\StudentEmployeeManagement.runtimeconfig.json
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\bin\Debug\net10.0\StudentEmployeeManagement.dll
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\bin\Debug\net10.0\StudentEmployeeManagement.pdb
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\StudentEmployeeManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\StudentEmployeeManagement.AssemblyInfoInputs.cache
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\StudentEmployeeManagement.AssemblyInfo.cs
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\StudentEmployeeManagement.csproj.CoreCompileInputs.cache
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\StudentEmployeeManagement.dll
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\refint\StudentEmployeeManagement.dll
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\StudentEmployeeManagement.pdb
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\StudentEmployeeManagement.genruntimeconfig.cache
+C:\Users\jaskaran.singh4\Desktop\.NET\StudentEmployeeManagement\obj\Debug\net10.0\ref\StudentEmployeeManagement.dll
